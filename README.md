@@ -1,5 +1,11 @@
 # React + TypeScript + Vite
 
+## Dad Jokes API
+
+The Fun Facts component retrieves jokes from [icanhazdadjoke.com](https://icanhazdadjoke.com/).
+The API requires no key; it returns JSON when the request includes the `Accept: application/json`
+header. Click the button to load a random joke.
+
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
 Currently, two official plugins are available:

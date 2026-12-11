@@ -5,19 +5,20 @@ import Header from './components/Header.tsx'
 import FunkyGif from './components/funkygif.tsx'
 import RandomFunFact from './components/RandomFunFact.tsx'
 import TolleListe from './components/tolleliste.tsx'
+import TaskItem from './components/TaskItem.tsx'
 
 function App() {
   const [isBoosted, setIsBoosted] = useState(false)
   const [clickCount, setClickCount] = useState(0)
 
-  const statusMessage = isBoosted ? 'feeling fabulous' : 'online'
+  const statusMessage = isBoosted ? 'feeling fabulous' : 'meow :3'
 
   useEffect(() => {
     if (!isBoosted) {
       return
     }
 
-    document.title = 'Nyan Cat boost active'
+    document.title = 'Super Nyan Cat boost active'
 
     const timeoutId = window.setTimeout(() => {
       setIsBoosted(false)
@@ -62,6 +63,11 @@ function App() {
         <FunkyGif imageurl="https://media.giphy.com/media/GkD4U3VfiIbzcBhQNu/giphy.gif" />
         <TolleListe />
       </div>
+
+      <section className={styles.taskSection} aria-label="Aufgaben">
+        <TaskItem title="Physik lernen" priority="wichtig" />
+        <TaskItem title="Ethik Arbeitsauftrag fertigstellen" priority="mittel" />
+      </section>
     </>
   )
 }

@@ -5,6 +5,13 @@
   margin-top: 2rem;
 }
 
+.taskSection {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
 .effectPanel {
   margin-top: 2rem;
   padding: 1.25rem 1.5rem;
